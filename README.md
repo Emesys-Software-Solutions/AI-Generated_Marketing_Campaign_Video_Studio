@@ -319,11 +319,17 @@ Download Final Marketing Video
 # 🎥 Project Demo
 
 <p align="center">
+  <a href="https://vimeo.com/1256704116">
+    <img
+      src="images/AI_Marketing_Video_Studio_Demo.png"
+      alt="Watch AI_Marketing_Video_Studio Demo"
+      width="900"
+    />
+  </a>
+</p>
 
-<!-- Add the project demo URL and thumbnail when available. -->
-
-**Project demo link and thumbnail can be added here.**
-
+<p align="center">
+  ▶️ <b>Click the thumbnail to watch the full project demo on Vimeo</b>
 </p>
 
 ---
@@ -368,22 +374,6 @@ The technical project report contains screenshots of the running application. Ad
 
 <p align="center">
   <img src="images/video-export.png" alt="Video Export" width="900">
-</p>
-
----
-## 🎥 Project Demo
-<p align="center">
-  <a href="https://vimeo.com/1256704116">
-    <img
-      src="images/AI_Marketing_Video_Studio_Demo.jpeg"
-      alt="Watch AI_Marketing_Video_Studio Demo"
-      width="900"
-    />
-  </a>
-</p>
-
-<p align="center">
-  ▶️ <b>Click the thumbnail to watch the full project demo on Vimeo</b>
 </p>
 
 ---
